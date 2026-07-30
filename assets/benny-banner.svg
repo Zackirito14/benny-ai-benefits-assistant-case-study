@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07182B"/>
+      <stop offset="52%" stop-color="#102A50"/>
+      <stop offset="100%" stop-color="#173F73"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#7CC7FF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="520" rx="28" fill="url(#grid)"/>
+  <circle cx="1430" cy="70" r="230" fill="#3B82F6" opacity="0.13" filter="url(#glow)"/>
+  <circle cx="1140" cy="480" r="210" fill="#8B5CF6" opacity="0.10" filter="url(#glow)"/>
+
+  <rect x="56" y="56" width="10" height="130" rx="5" fill="url(#accent)"/>
+  <text x="94" y="116" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#7DD3FC">BENNY AI</text>
+  <text x="94" y="190" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF">Employee Benefits Assistant</text>
+  <text x="94" y="241" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#C3D7EF">
+    Authenticated conversational support, streaming responses, and structured employee workflows
+  </text>
+
+  <g transform="translate(94,298)">
+    <rect width="142" height="42" rx="21" fill="#123222" stroke="#4ADE80" stroke-opacity="0.75"/>
+    <text x="71" y="27" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#E0FFE9">Node.js</text>
+
+    <rect x="158" width="142" height="42" rx="21" fill="#2C234D" stroke="#A78BFA" stroke-opacity="0.75"/>
+    <text x="229" y="27" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#F1EDFF">OpenAI</text>
+
+    <rect x="316" width="156" height="42" rx="21" fill="#143325" stroke="#34D399" stroke-opacity="0.75"/>
+    <text x="394" y="27" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#E4FFF1">MongoDB</text>
+
+    <rect x="488" width="154" height="42" rx="21" fill="#3B3015" stroke="#FBBF24" stroke-opacity="0.75"/>
+    <text x="565" y="27" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#FFF6D6">Firebase</text>
+
+    <rect x="658" width="164" height="42" rx="21" fill="#0F2E49" stroke="#22D3EE" stroke-opacity="0.75"/>
+    <text x="740" y="27" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#DDF8FF">Streaming API</text>
+  </g>
+
+  <text x="94" y="407" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#91AAC7">
+    Portfolio case study • Production code, prompts, credentials, and internal benefits data excluded
+  </text>
+
+  <!-- Assistant UI illustration -->
+  <g transform="translate(1012,70)">
+    <rect x="0" y="0" width="500" height="360" rx="26" fill="#08182E" stroke="#4EA2FF" stroke-width="2"/>
+    <rect x="22" y="22" width="456" height="54" rx="14" fill="#112B4B"/>
+    <circle cx="53" cy="49" r="16" fill="url(#accent)"/>
+    <text x="53" y="56" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">B</text>
+    <text x="82" y="44" font-family="Arial" font-size="17" font-weight="700" fill="#FFFFFF">Benny — Benefits Coordinator</text>
+    <text x="82" y="63" font-family="Arial" font-size="12" fill="#95AECA">AI assistant • authenticated employee support</text>
+
+    <rect x="22" y="94" width="138" height="238" rx="16" fill="#0C203B"/>
+    <rect x="39" y="116" width="104" height="34" rx="17" fill="#17365C"/>
+    <text x="91" y="138" text-anchor="middle" font-family="Arial" font-size="12" fill="#DCEAFF">Quick Actions</text>
+
+    <rect x="39" y="168" width="104" height="34" rx="12" fill="#132C4B"/>
+    <rect x="39" y="214" width="104" height="34" rx="12" fill="#132C4B"/>
+    <rect x="39" y="260" width="104" height="34" rx="12" fill="#132C4B"/>
+
+    <rect x="178" y="94" width="300" height="238" rx="16" fill="#0B1D35"/>
+    <rect x="198" y="122" width="164" height="52" rx="16" fill="#FFFFFF"/>
+    <rect x="318" y="190" width="136" height="46" rx="16" fill="#2585F5"/>
+    <rect x="198" y="252" width="222" height="50" rx="16" fill="#FFFFFF"/>
+
+    <line x1="214" y1="139" x2="330" y2="139" stroke="#9CB2CA" stroke-width="4" stroke-linecap="round"/>
+    <line x1="214" y1="154" x2="304" y2="154" stroke="#CAD6E4" stroke-width="4" stroke-linecap="round"/>
+    <line x1="337" y1="211" x2="431" y2="211" stroke="#DDEBFF" stroke-width="4" stroke-linecap="round"/>
+    <line x1="214" y1="270" x2="395" y2="270" stroke="#9CB2CA" stroke-width="4" stroke-linecap="round"/>
+    <line x1="214" y1="285" x2="358" y2="285" stroke="#CAD6E4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <rect x="1" y="1" width="1598" height="518" rx="27" fill="none" stroke="#5D8DC7" stroke-opacity="0.35" stroke-width="2"/>
+</svg>
